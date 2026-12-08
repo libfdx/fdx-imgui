@@ -1,0 +1,16 @@
+[versions]
+extensionRelease = "0.0.1"
+libfdx = "62219e0-SNAPSHOT"
+jimgui = "-SNAPSHOT"
+easyPublishing = "0.1.2"
+
+[plugins]
+easyPublishing = { id = "com.github.xpenatan.easy-publishing", version.ref = "easyPublishing" }
+
+[libraries]
+jimgui-core = { module = "com.github.xpenatan.jImGui:imgui-core", version.ref = "jimgui" }
+libfdx-fdx = { module = "io.github.libfdx:fdx", version.ref = "libfdx" }
+libfdx-application = { module = "io.github.libfdx:application", version.ref = "libfdx" }
+libfdx-display = { module = "io.github.libfdx:display", version.ref = "libfdx" }
+libfdx-input = { module = "io.github.libfdx:input", version.ref = "libfdx" }
+libfdx-graphics = { module = "io.github.libfdx:graphics", version.ref = "libfdx" }
